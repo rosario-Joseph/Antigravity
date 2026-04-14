@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신나는 구구단 대모험!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>🚀 구구단 대모험 🚀</h1>
+            <p>10문제를 빠르게 풀어볼까요?</p>
+            <button id="start-btn" class="primary-btn">게임 시작!</button>
+            <p class="high-score-text">최고 점수: <span id="high-score">0</span>점</p>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <div class="header">
+                <div class="progress">문제: <span id="current-question">1</span> / 10</div>
+                <div class="score">점수: <span id="score">0</span></div>
+            </div>
+            <div class="question-container">
+                <h2 id="question">2 x 3 = ?</h2>
+            </div>
+            <div class="options-container" id="options">
+                <button class="option-btn">1</button>
+                <button class="option-btn">2</button>
+                <button class="option-btn">3</button>
+                <button class="option-btn">4</button>
+            </div>
+            <div id="feedback" class="feedback"></div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <h2>게임 종료! 🎉</h2>
+            <div class="final-score-container">
+                <span class="final-score-label">내 점수</span>
+                <div id="final-score" class="final-score-value">0</div>
+            </div>
+            <p id="result-message" class="result-message">참 잘했어요!</p>
+            <button id="restart-btn" class="primary-btn">다시 하기</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
